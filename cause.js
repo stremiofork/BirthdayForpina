@@ -1,23 +1,23 @@
  // Reasons database
  const reasons = [
     { 
-        text: "You’re such a kind and wonderful person, and I feel lucky to share such a good bond with you. 💖", 
-        emoji: "🌟",
-        gif: "gif1.gif"
-    },
-    { 
-        text: "May your day be filled with love, laughter, and endless joy. 🌸 ", 
-        emoji: "💗",
-        gif: "gif2.gif"
-    },
-    { 
-        text: "Wishing you success, happiness, and everything your heart desires. ✨ ", 
+        text: "Walapun Kita berjauhan, kamu selalu dekat di hatiku. 💖", 
         emoji: "💕",
         gif: "gif1.gif"
     },
     { 
-        text: "Stay the amazing girl you are—always spreading positivity around. Have the happiest year ahead! 🥳 ", 
-        emoji: "🌟",
+        text: "Terima kasih sudah menemani hari-hariku dan membuatku tersenyum. 🌸", 
+        emoji: "✨",
+        gif: "gif2.gif"
+    },
+    { 
+        text: "Aku berharap ulang tahunmu dipenuhi kebahagiaan dan hal-hal baik. 🎂", 
+        emoji: "💖",
+        gif: "gif1.gif"
+    },
+    { 
+        text: "Suatu hari nanti aku ingin merayakan ulang tahunmu bersamamu secara langsung. ❤️", 
+        emoji: "🌷",
         gif: "gif2.gif"
     }
 ];
@@ -65,7 +65,7 @@ function displayNewReason() {
         reasonsContainer.appendChild(card);
         
         // Update counter
-        reasonCounter.textContent = `Reason ${currentReasonIndex + 1} of ${reasons.length}`;
+        reasonCounter.textContent = `Pesan ${currentReasonIndex + 1} Dari ${reasons.length}`;
         
         currentReasonIndex++;
 
@@ -76,7 +76,7 @@ function displayNewReason() {
                 duration: 0.5,
                 ease: "elastic.out",
                 onComplete: () => {
-                    shuffleButton.textContent = "Enter Our Storylane 💫";
+                    shuffleButton.textContent = "Masuk ke Cerita Kita 💫";
                     shuffleButton.classList.add('story-mode');
                     shuffleButton.addEventListener('click', () => {
                         gsap.to('body', {
